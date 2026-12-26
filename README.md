@@ -2,6 +2,8 @@
 
 Aetherust, **The Binding of Isaac: Repentance+** için steampunk/dişli temalı özel bir karakter modudur. Özel karakter görselleri, dişli temalı gözyaşı efektleri, özel tüketilebilir eşya/anlatıcı sesleri ve **Aetherust'ın WD-40'ı** adlı eşyayı içerir.
 
+[`DUYURU.md`](DUYURU.md)
+
 ## Gereksinimler
 
 - The Binding of Isaac: Repentance+ (Steam'deki güncel sürüm önerilir)
