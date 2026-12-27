@@ -2,9 +2,11 @@
 
 Aetherust Modu ile ilgilenen herkese teşekkür ederim.
 
-Yakın zamanda kapsamlı bir düzeltme ve oynanış iyileştirmesi güncellemesi paylaşacağım. 
-V2.0.0 sürümünde ki birçok sorunun farkındayım ve güncel olarak üzerinde çalışıyorum.
-Modu deneyimlemek isteyenler yine de mevcut sürüm üzerinden deneyimleyebilir.
+(  YENİ SÜRÜM YAYINDA: https://github.com/aetherust/Aetherust/releases/tag/V3.0.0 )
+
+~Yakın zamanda kapsamlı bir düzeltme ve oynanış iyileştirmesi güncellemesi paylaşacağım.~ 
+~V2.0.0 sürümünde ki birçok sorunun farkındayım ve güncel olarak üzerinde çalışıyorum.~
+Modu deneyimlemek isteyenler YENİ sürüm üzerinden deneyimleyebilir.
 Modu denediği için Youtuber: Ozonsanchez ' e Teşekkürlerimi iletirim.
 
 Güncelleme için beklemede kalın! :)
